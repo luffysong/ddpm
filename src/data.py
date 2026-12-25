@@ -5,6 +5,12 @@ from __future__ import annotations
 from torch.utils.data import DataLoader
 from torchvision import datasets, transforms
 
+# 更换 CIFAR-10 下载源
+datasets.CIFAR10.url = (
+    "https://huggingface.co/datasets/"
+    "MIT-OL-AI-D/cifar-10-python/"
+    "resolve/main/cifar-10-python.tar.gz"
+)
 
 def make_cifar10_loader(
     root: str = "data",
