@@ -32,7 +32,7 @@ def make_cifar10_loader(
     dataset = datasets.CIFAR10(
         root="./data",
         train=True,
-        download=download,
+        download=True,
         transform=transforms.Compose(transform_list),
     )
     return DataLoader(
