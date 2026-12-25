@@ -5,9 +5,10 @@ import argparse
 from pathlib import Path
 
 import torch
-from src.diffusion import GaussianDiffusion
 from torchvision import datasets, transforms
 from torchvision.utils import save_image
+
+from src.diffusion import GaussianDiffusion
 
 
 def main() -> None:

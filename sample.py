@@ -5,10 +5,11 @@ import argparse
 from pathlib import Path
 
 import torch
+from torchvision.utils import save_image
+
 from src.diffusion import GaussianDiffusion
 from src.model import UNet
 from src.utils import set_seed
-from torchvision.utils import save_image
 
 
 def parse_args() -> argparse.Namespace:

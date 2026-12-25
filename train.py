@@ -11,12 +11,13 @@ from contextlib import nullcontext
 from pathlib import Path
 
 import torch
+from torch.nn.utils import clip_grad_norm_
+from tqdm.auto import tqdm
+
 from src.data import make_cifar10_loader
 from src.diffusion import GaussianDiffusion
 from src.model import UNet
 from src.utils import create_ema_model, save_checkpoint, save_grid, set_seed, update_ema
-from torch.nn.utils import clip_grad_norm_
-from tqdm.auto import tqdm
 
 
 def parse_args() -> argparse.Namespace:
