@@ -1,0 +1,10 @@
+torch>=2.1.0
+torchvision>=0.16.0
+numpy>=1.24
+matplotlib>=3.7
+tqdm>=4.66
+Pillow>=9.5
+pytest>=7.4
+# Optional for FID evaluation:
+# torchmetrics[image]>=1.3
+# torch-fidelity>=0.3.0

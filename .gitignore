@@ -221,3 +221,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+.venv/
+__pycache__/
+.pytest_cache/
+data/
+outputs/*.pt
+outputs/*.png
+outputs/*.csv
